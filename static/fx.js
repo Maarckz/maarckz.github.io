@@ -539,6 +539,7 @@
       state.lastSd = state.sd;
       state.vel += (rawV - state.vel) * .18;
       state.adFx += .1 * (state.sd - state.adFx);
+      /* Efeito de inclinação no scroll desativado:
       if (!reduced && container) {
         var target = clamp(state.vel * .15, -6, 6);
         state.skew += (target - state.skew) * .16;
@@ -557,6 +558,7 @@
           container.style.transform = "skewY(" + state.skew.toFixed(3) + "deg)";
         }
       }
+      */
       sbUpdate();
       checkReveals();
       if (cur.on && cur.el) {
